@@ -1,14 +1,19 @@
-mahasiswa = {
-    "Nama"      : "Rafi",
-    "NIM"       : "072",
-    "Prodi"     : "Informatika",
-    "Semester"  : "2"
+Takjil = {
+    "Penerima" : "Sapri",
+    "Nomor" : "005",
+    "Jenis" : "Nasi kotak",
+    "Pemberi" : "Sadji"
 }
-mahasiswa["Alamat"] = "Jalan Sentosa"
-mahasiswa["Email"] = "salimkhaerul20@gmail.com"
-mahasiswa.update({"Semester": 3})
+Takjil["Alamat"] = "Jalan Jakarta"
+Takjil["PJ"] = "Panitia Masjid"
 
-print(len(mahasiswa))
+print(Takjil)
+Takjil.update({"Pemberi": "Fikri"})
+print(len(Takjil))
 
-for i, j in mahasiswa.items():
+for i, j in Takjil.items():
     print(f"{i} : {j}")
+print(Takjil)
+
+Takjil.pop("PJ")
+print(Takjil)
